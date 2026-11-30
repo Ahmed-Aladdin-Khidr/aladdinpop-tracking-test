@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Tracking test page</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;color:#1b2a41}nav a{margin-right:14px}input,button{font:inherit;padding:8px;margin:4px 0}label{display:block}code{background:#f2f5fa;padding:1px 4px}</style>
+<nav><a href="/">Home</a><a href="/pricing/">Pricing</a><a href="/services/">Services</a></nav>
+<h1>Visitor Workspace tracking test</h1>
+<p>Test page for <code>test.aladdinpop.com</code>. It loads the Visitor Workspace script from <code>127.0.0.1:4310</code>, so tracking only works in a browser on the machine running the local backend.</p>
+<ol><li>Allow tracking when asked.</li><li>Browse Pricing and Services.</li><li>Submit the form below.</li><li>Open the dashboard at <code>http://127.0.0.1:4310</code>.</li></ol>
+<h2>Contact form</h2>
+<form action="/thank-you/" method="get">
+<label>Name <input name="name" autocomplete="name"></label>
+<label>Email <input name="email" type="email" autocomplete="email"></label>
+<label>Company <input name="company" autocomplete="organization"></label>
+<button>Send</button></form>
+<p><small>Synthetic test only. Do not enter real personal data.</small></p>
+<script async src="http://127.0.0.1:4310/sdk/v1.js" data-site="0873c676-8643-4a3f-8cb0-fae7380a26bb"></script>
